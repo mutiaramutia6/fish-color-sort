@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fish Color Sort</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <img class="logo" src="assets/images/logo.png" alt="Fish Color Sort">
+      <section class="stats" aria-label="Status permainan">
+        <div class="stat">
+          <span>Skor</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span>Waktu</span>
+          <strong id="timer">60</strong>
+        </div>
+        <div class="stat">
+          <span>Combo</span>
+          <strong id="combo">x1</strong>
+        </div>
+      </section>
+      <button class="icon-button" id="soundToggle" type="button" aria-label="Aktifkan atau matikan suara">♪</button>
+    </header>
+
+    <section class="play-area" aria-label="Area permainan">
+      <div class="target-row" id="bowls" aria-label="Mangkuk warna">
+        <button class="bowl" data-color="blue" type="button" aria-label="Mangkuk biru">
+          <img src="assets/images/bowl-blue.png" alt="">
+          <span>Biru</span>
+        </button>
+        <button class="bowl" data-color="orange" type="button" aria-label="Mangkuk oranye">
+          <img src="assets/images/bowl-orange.png" alt="">
+          <span>Oranye</span>
+        </button>
+        <button class="bowl" data-color="brown" type="button" aria-label="Mangkuk cokelat">
+          <img src="assets/images/bowl-brown.png" alt="">
+          <span>Cokelat</span>
+        </button>
+      </div>
+
+      <div class="pond" id="pond" aria-label="Kolam ikan"></div>
+    </section>
+
+    <footer class="controls">
+      <button class="primary-button" id="startButton" type="button">Mulai</button>
+      <button class="secondary-button" id="resetButton" type="button">Ulangi</button>
+    </footer>
+  </main>
+
+  <section class="modal active" id="messagePanel" role="dialog" aria-modal="true" aria-labelledby="messageTitle">
+    <div class="modal-card">
+      <h1 id="messageTitle">Fish Color Sort</h1>
+      <p id="messageText">Masukkan ikan ke mangkuk dengan warna yang sama sebelum waktu habis.</p>
+      <button class="primary-button" id="messageButton" type="button">Main</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
